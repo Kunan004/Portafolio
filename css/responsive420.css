@@ -1,0 +1,468 @@
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities; */
+
+@media (max-width: 435px) {
+    /* @tailwind base;
+    @tailwind components;
+    @tailwind utilities; */
+body,html{
+    margin: 0rem;
+    padding: 0rem;
+    font-family: "Chakra Petch", sans-serif;
+    background-color: #0a0f13;
+}
+
+#burger{
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    margin: 0rem;
+    background-color: #042926;
+}
+.burger-iconoMenu{
+    width: 40px;
+}
+
+.nav-contenedor{
+    display: none;
+}
+
+/* header */
+.divDisponibilidad{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    align-items: center;
+    text-align: center;
+    gap: 5px;
+    color: #04c724;
+}
+
+#contenedorSobreMi{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 2.5rem;
+}
+.contenedorBiografiaSobreMi{
+    display: flex;
+    justify-content: center;
+    /* flex-direction: column; */
+    flex-wrap: wrap;
+    align-items: center;
+    text-align: center;
+    /* gap: .5rem; */
+    max-width: 100%;
+    width: auto;
+    padding: .3rem;
+    /* box-shadow: 2px 2px 2px 0px #04c724; */
+    border-radius: 25px;
+    /* background-image: linear-gradient(#0e4d43, #041110); */
+    background-image: linear-gradient(to bottom,#031c2b, #0f1417);
+}
+.infoPerfil {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center; /* o center si querés todo centrado */
+  /* max-width: 85rem; */
+  color: #ffffff;
+  text-align: center;
+  gap: 0rem;
+}
+.tituloPrincipal{
+    font-size: 35px;
+}
+.imgPerfil-contenedor{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: 0rem;
+}
+.imgPerfil{
+    width: 10rem;
+    margin: .5rem;
+    border-radius: 50%;
+    box-shadow: 2px 2px 4px 0px #04c724;
+}
+.parrafoBiografia{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    /* align-items: center; */
+    text-align: center;
+    max-width: 20rem;
+    margin: 0rem auto;
+    padding: .1rem;
+    line-height: 1.5;
+    color: #d2d0d0;
+    font-size: 18px;
+}
+/* iconos redes */
+
+.iconEmail,
+.iconCv,
+.iconRedesLinkedin,
+.iconRedesWhatsapp,
+.iconRedesGithub {
+    margin: .3rem;
+    width: 25px;
+}
+
+.div-icono-linkedin a,
+.div-icono-wpp a,
+.div-icono-email a,
+.div-icono-github a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    margin: .5rem;
+    padding-top: 0rem;
+    padding-bottom: 0rem;
+    padding-left: .5rem;
+    padding-right: .8rem;
+    border-radius: 25px;
+    box-shadow: 0px 1px 2px 1px #496c79;
+    color: #ffffff;
+}
+.div-icono-descargarCv a{
+    border-radius: 25px;
+    box-shadow: 0px 1px 2px 1px #496c79;
+    background-image: linear-gradient(to left,#0f726a,#011d1a);
+    /* font-weight: bold; */
+    color: #d2d0d0;
+    padding-top: 0rem;
+    padding-bottom: 0rem;
+    padding-left: .5rem;
+    padding-right: .8rem;
+}
+/* Seccion de skills desarrollo web,backemd,autodidacta */
+
+.headerContenedorSkills{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    margin: 1rem;
+    gap: 1rem;
+
+}
+
+.headerSkills{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    text-align: center;
+    max-width: 25rem;
+    box-shadow: 0px 0px 0px 1.5px #565856;
+    /* border: 2px solid #000000; */
+    border-radius: 25px;
+    padding: .3rem;
+    font-size: 20px;
+    color: #a3a3a3;
+    /* background-image: linear-gradient(#0e4d43, #041110); */
+    /* background-image: linear-gradient(#031c2b, #22363d); */
+    
+}
+.headerSkills-h2{
+    margin: .3rem;
+    font-size: 30px;
+    color: #36db51;
+}
+
+/*Sobre mi */
+
+#sobreMi{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    /* gap: .5rem; */
+    max-width: 100%;
+    width: auto;
+    margin: 1rem;
+    /* margin-top: -80px; */
+    scroll-margin-top: 110px;
+    padding: .3rem;
+    /* box-shadow: 2px 2px 15px 0px #e66428;
+    border-radius: 25px; */
+    /* background-image: linear-gradient(#836f66, #041110); */
+    /* background-image: linear-gradient(#0e4d43, #041110); */
+}
+
+.parrafo-sobreMi-img-div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    /* width: 25rem; */
+    max-width: 100%;
+    margin: 0rem;
+    padding: .3rem;
+    box-shadow: 0px 1px 2px 1px #496c79;
+    border-radius: 25px;
+    background-image: linear-gradient(to left,#0f726a,#011d1a);
+}
+.parrafo-SobreMi{
+    justify-content: center;
+    flex-wrap: wrap;
+    text-align: center;
+    max-width: 100%;
+    /* width: 35rem; */
+    margin: .3rem;
+    padding: .3rem;
+    color: #a3a3a3;
+    /* font-size: 20px; */
+    /* line-height: 35px; */
+   
+}
+
+/* HABILIDADES */
+#Habilidades{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    width: 35rem;
+    max-width: 100%;
+    box-shadow: 0px 1px 2px 1px #496c79;
+    /* border: 2px solid #000000; */
+    border-radius: 25px;
+    /* margin: 1rem auto; */
+    padding: .1rem;
+    /* font-size: 20px; */
+    background-image: linear-gradient(to left,#0f726a,#011d1a);
+}
+.contenedorHabilidades{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: .1rem;
+}
+.headerHabilidades{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    color: #ffffff;
+}
+.IconHabilidades{
+    width: 25px;
+}
+.divBoxHabilidades{
+    /* text-align: center; */
+    /* border: 2px solid #bee2eb ; */
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    align-items: center;
+    text-align: center;
+    gap: .5rem;
+    /* width: 8rem; */
+    /* border: 1px solid red; */
+    box-shadow: 0px 1px 2px 1px #496c79;
+    border-radius: 25px;
+    margin: .5rem;
+    padding: .3rem .5rem .3rem .5rem;
+    font-size: 18px;
+    color: #ffffff;
+    background-color: #031c2b;
+    /* box-shadow: 3px 3px 20px 1px #db07e2 */
+}
+
+/* Lugar de trabajo */
+
+.div-LugarDeTrabajo{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    margin: 1rem;
+    box-shadow: 0px 1px 2px 1px #496c79;
+    border-radius: 25px;
+    background-image: linear-gradient(to left,#0f726a,#011d1a);
+}
+.divImgLugarDeEstudio{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: .5rem;
+}
+.div-h2-parrafo{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    width: auto;
+}
+.h2-divParrafoLugarDeTrabajo{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin: .5rem;
+    color: #04c724;
+    font-size: 35px;
+}
+.parrafoLugarDeTrabajo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    max-width: 100%;
+    /* font-size: 20px; */
+    margin: .3rem;
+    padding: .3rem;
+    color: #a3a3a3;
+}
+.imgSobreMiEstudio{
+    align-items: center;
+    border-radius: 25px;
+    box-shadow: 0px 1px 2px 1px #496c79;
+    width: 20rem;
+    margin: .3rem;
+}
+/* Experiencia */
+#contenedor-timeline{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    scroll-margin-top: 70px;
+    margin: 0rem;
+}
+.h2-experiencia{
+    margin: .3rem;
+    color: #04c724;
+    font-size: 35px;
+}
+
+.timeline{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 100%;
+    margin: 1rem;
+    padding: .3rem;
+    box-shadow: 2px 2px 4px 0px #04c724;;
+    background-image: linear-gradient(#031c2b, #22363d);
+}
+
+/* PROYECTOS */
+.titleProyectos{
+    color: #04c724;
+    text-align: center;
+    font-size: 40px;
+}
+
+.card-body-button{
+    width: 10rem;
+    border-radius: 25px;
+    padding: .5rem;
+    box-shadow: 2px 2px 4px 0px #04c724;
+    background-image: linear-gradient(#031c2b, #22363d);
+}
+.card-body-button:hover{
+    background-image: linear-gradient(#04c724,#112515);
+}
+#Proyectos{
+    scroll-margin-top: 110px;
+}
+.divProyecto{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    max-width: 100%;
+    width: 20rem;
+    margin: 1rem;
+
+}
+.card{
+    /* border: 2px solid #04c724; */
+    max-width: 100%;
+    width: 20rem;
+    box-shadow: 2px 2px 4px 0px #04c724;
+    margin: .5rem;
+    background-image: linear-gradient(#031c2b, #22363d);
+}
+.card:hover{
+    transform: scale(1.05); /* agranda un 5% */
+    transition: transform 0.8s ease; /* suaviza el efecto */
+}
+.card img{
+    border-radius: 25px;
+    
+}
+.card-title{
+    color: #04c724;
+    font-size: 25px;
+}
+.card-body{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    text-align: center;
+    max-width: 100%;
+    color: #ffffff;
+    
+}
+.card-img-top{
+    width: 100%;
+    padding: .3rem;
+}
+.ProyectosDivIconsContenedor{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    scroll-margin-top: 110px;
+}
+.ProyectosDivIcons{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    text-align: center;
+    border-radius: 25px;
+    box-shadow: 2px 2px 4px 0px #04c724;
+    padding: 2px 10px 2px 10px;
+    margin: .3rem;
+    gap: 3px;
+    cursor: pointer;
+}
+.ProyectosIconHabilidades{
+    width: 20px;
+}
+
+
+} /* Termina media de 435px movil */
+
+@media (max-width: 900px) { 
+#burger{
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    margin: 0rem;
+    background-color: #042926;
+}
+.burger-iconoMenu{
+    width: 40px;
+}
+
+.nav-contenedor{
+    display: none;
+}
+}
